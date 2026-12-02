@@ -1,8 +1,15 @@
-# EAS-SISOP-STATIX-OS-
+# Statix OS 🐧📊
 
-Basis OS: Ubuntu LTS (Linux Kernel)   
+Statix OS adalah distribusi Linux kustom berbasis Ubuntu yang dirancang khusus untuk kebutuhan **Data Science dan Big Data**.
 
-Target Pengguna: Data Scientist, Data Engineer, Peneliti, dan Mahasiswa yang membutuhkan lingkungan komputasi statistik dan big data yang siap pakai (out-of-the-box).
+## 🚀 Fitur Utama
+- Dilengkapi tools analisis data seperti Python, R, dan JupyterLab.
+- Integrasi Apache Spark dan PostgreSQL untuk pengolahan data skala besar.
+- Kustomisasi sistem dan lingkungan kerja siap pakai (*out-of-the-box*).
 
-Filosofi Nama:Kata "Statix" diambil dari akar kata Statistics (Statistika) yang menjadi fondasi utama dalam analisis data, dipadukan dengan kesan modern/futuristik.
-Tujuannya adalah menyediakan sistem operasi yang stabil, cepat, dan presisi tinggi layaknya ilmu statistik dalam membedah data mentah menjadi informasi yang bernilai.
+## 🛠️ Daftar Tools yang Disertakan
+1. Python & R
+2. JupyterLab
+3. Apache Spark
+4. PostgreSQL
+5. Pandas, NumPy, Scikit-learn
